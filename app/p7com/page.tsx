@@ -163,11 +163,19 @@ function BatchManager() {
     setLoading(true);
     setMsg(null);
     try {
-      const res = await fetch(`/api/batches?variant=${v}&mode=admin`);
-      const json = await res.json();
-      setBatches(json.batches ?? []);
-    } catch {
-      setMsg({ type: 'err', text: '載入失敗' });
+      const res = await fetch(`/api/batches?variant=${v}&mode=admin`, {
+        cache: 'no-store',
+        credentials: 'same-origin',
+      });
+      const json = await res.json().catch(() => null) as { batches?: BatchAdmin[]; error?: string; message?: string } | null;
+      if (!res.ok) {
+        const detail = json?.message || json?.error;
+        throw new Error(res.status === 401 ? '登入已過期，請重新登入' : detail || `載入失敗 (${res.status})`);
+      }
+      setBatches(json?.batches ?? []);
+    } catch (error) {
+      setBatches([]);
+      setMsg({ type: 'err', text: error instanceof Error ? error.message : '載入失敗' });
     } finally {
       setLoading(false);
     }

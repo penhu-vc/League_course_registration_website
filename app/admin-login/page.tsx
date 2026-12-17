@@ -229,7 +229,6 @@ function AdminLoginContent() {
         <a
           href={loginUrl}
           style={{
-            display: 'block',
             width: '100%',
             height: '58px',
             borderRadius: '20px',
