@@ -27,6 +27,48 @@
       "courseDate": "4/27 - 5/3",
       "endDateIso": "2026-04-25",
       "forceShow": false
+    },
+    {
+      "id": "batch-5",
+      "label": "第八梯",
+      "courseDate": "6/22 - 6/29",
+      "endDateIso": "2026-06-22",
+      "forceShow": false
+    },
+    {
+      "id": "batch-9",
+      "label": "第九梯",
+      "courseDate": "7/6 - 7/12",
+      "endDateIso": "2026-07-05",
+      "forceShow": false
+    },
+    {
+      "id": "batch-10",
+      "label": "第10梯",
+      "courseDate": "7/20 - 7/26",
+      "endDateIso": "2026-07-19",
+      "forceShow": false
+    },
+    {
+      "id": "batch-11",
+      "label": "第11梯",
+      "courseDate": "8/3 - 8/9",
+      "endDateIso": "2026-08-02",
+      "forceShow": false
+    },
+    {
+      "id": "batch-12",
+      "label": "第12梯",
+      "courseDate": "8/17 - 8/23",
+      "endDateIso": "2026-08-16",
+      "forceShow": false
+    },
+    {
+      "id": "batch-13",
+      "label": "第13梯",
+      "courseDate": "8/31 - 9/6",
+      "endDateIso": "2026-09-05",
+      "forceShow": false
     }
   ]
 }
